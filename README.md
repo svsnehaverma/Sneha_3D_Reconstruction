@@ -2,11 +2,19 @@
 
 **Dr Sneha Verma | Newcastle University**
 
-[Explore the interactive COLMAP viewer](https://svsnehaverma.github.io/Sneha_3D_Reconstruction/colmap.html) · [Original image-based preview](https://svsnehaverma.github.io/Sneha_3D_Reconstruction/)
+[Explore the Philip Robinson Library model](https://svsnehaverma.github.io/Sneha_3D_Reconstruction/philip-robinson-library.html) · [Explore the interactive COLMAP viewer](https://svsnehaverma.github.io/Sneha_3D_Reconstruction/colmap.html) · [Original image-based preview](https://svsnehaverma.github.io/Sneha_3D_Reconstruction/)
 
 I wanted to make the different stages of 3D reconstruction easier to understand and explore. Rather than showing only the final model, this viewer lets you move between the sparse point cloud, dense point cloud and surface mesh. The intended case study is Newcastle University Library, using COLMAP outputs generated from overlapping photographs.
 
 The viewer currently includes a clearly labelled synthetic architectural example. The actual Newcastle University Library reconstruction files have not yet been published here. You can open your own COLMAP outputs directly in the browser without uploading them to a server.
+
+## Philip Robinson Library — interactive architectural study
+
+I created this new browser-based building model using my phone photographs of the Philip Robinson Library as references. It explores the main brick volumes, repeated window bays and entrance, and lets visitors rotate, zoom, inspect the surfaces and export the illustrative geometry.
+
+[Open the interactive model](https://svsnehaverma.github.io/Sneha_3D_Reconstruction/philip-robinson-library.html)
+
+The viewer includes a solid model, a triangle wireframe and a sampled point view. These are generated from manually constructed geometry, **not a new COLMAP reconstruction**. The dimensions and unseen surfaces are approximate, and the model is not suitable for surveying or quantitative evaluation. The existing COLMAP viewer remains available separately.
 
 ## How the reconstruction works
 
@@ -41,6 +49,7 @@ Open http://localhost:8000/colmap.html in a WebGL-capable browser. Internet acce
 
 | File | Purpose |
 | --- | --- |
+| philip-robinson-library.html | Interactive photo-referenced architectural study with PLY and OBJ export. |
 | colmap.html | Interactive viewer for COLMAP sparse, dense and mesh outputs, with an explicitly synthetic built-in example. |
 | index.html | Original educational image-brightness point-cloud preview; not a true SfM reconstruction. |
 | README.md | Project description, usage and limitations. |
